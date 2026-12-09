@@ -1,5 +1,7 @@
 # pack-context
 
+[![npm](https://img.shields.io/npm/v/pack-context)](https://www.npmjs.com/package/pack-context)
+
 Pack a repository into a token-optimized snapshot for AI chats, in one command.
 
 ```sh
