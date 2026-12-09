@@ -1,0 +1,8 @@
+node_modules/
+dist/
+bin/
+*.tgz
+.context-pack.txt
+.env
+.env.*
+!.env.example
